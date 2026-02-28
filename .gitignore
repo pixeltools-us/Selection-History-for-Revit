@@ -1,0 +1,56 @@
+# Pixeltools — Standard .gitignore for Revit Add-in Repos
+# Copy to repo root as .gitignore
+
+# Build output
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# Secrets and credentials — NEVER commit these
+*.env
+*.env.*
+appsettings.local.json
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Autodesk / Revit local config
+# (addin files go in the repo, but not local overrides)
+*.addin.user
+
+# Local dev artifacts
+_workspace/
+AddinManagerTest/
+*.bundle.zip
+*.bundle/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+*.swp
+*~
+.idea/
+*.iml
+
+# Local workflow files — never in public repos
+CLAUDE.md
+push.ps1
